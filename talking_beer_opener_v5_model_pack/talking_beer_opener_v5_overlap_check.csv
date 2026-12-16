@@ -1,0 +1,16 @@
+part_a,part_b,xy_gap_mm,x_overlap_mm,y_overlap_mm,z_overlap_mm,body_collision
+tp4056,battery,5.5,23.0,0,5.0,NO
+tp4056,speaker,41.75,11.75,0,0,NO
+tp4056,dfplayer,42.5,9.5,0,5.0,NO
+tp4056,switch,120.75,0,0,2.2,NO
+tp4056,metal_opener,79.0,31.0,0,0,NO
+battery,speaker,1.25,7.75,0,0,NO
+battery,dfplayer,2.0,5.5,0,6.2,NO
+battery,switch,80.39,0,0,3.4,NO
+battery,metal_opener,38.5,23.0,0,0,NO
+speaker,dfplayer,9.75,0,27.0,5.6,NO
+speaker,switch,54.32,0,0,3.4,NO
+speaker,metal_opener,8.75,19.25,0,0.4,NO
+dfplayer,switch,51.25,13.75,0,7.2,NO
+dfplayer,metal_opener,9.5,17.0,0,0.2,NO
+switch,metal_opener,0.0,6.75,10.5,0,NO

@@ -1,0 +1,7 @@
+part,component_envelope_mm,pocket_or_locator,clearance,top_clearance_to_cover_plane_mm
+tp4056,31.0 x 20.0 x 5.0,34.0 x 23.0 mm,"x 1.5 per side, y 1.5 per side",9.2
+battery,23.0 x 35.0 x 6.2,26.0 x 38.0 mm,"x 1.5 per side, y 1.5 per side",8.0
+speaker,28.5 x 28.5 x 5.8,32.0 mm diameter,1.75,1.8
+dfplayer,24.0 x 27.0 x 12.2,27.0 x 30.0 mm,"x 1.5 per side, y 1.5 per side",2.0
+switch,18.5 x 10.5 x 7.2,21.0 x 13.0 mm,"x 1.2 per side, y 1.2 per side",4.2
+full_metal_opener,"about 46.0 head, 22.0 handle, 1.7 thick",top tunnel plus large cover window,1.6 mm nominal around metal model,0.5

@@ -1,0 +1,16 @@
+pair,aabb_overlap_mm3,status
+TP4056 STEP-derived / 502030 battery placeholder,0.0,OK
+TP4056 STEP-derived / DFPlayer STEP-derived,0.0,OK
+TP4056 STEP-derived / 28mm speaker STEP-derived,0.0,OK
+TP4056 STEP-derived / KW12 switch STEP-derived,0.0,OK
+TP4056 STEP-derived / trimmed metal opener placeholder,0.0,OK
+502030 battery placeholder / DFPlayer STEP-derived,0.0,OK
+502030 battery placeholder / 28mm speaker STEP-derived,0.0,OK
+502030 battery placeholder / KW12 switch STEP-derived,0.0,OK
+502030 battery placeholder / trimmed metal opener placeholder,0.0,OK
+DFPlayer STEP-derived / 28mm speaker STEP-derived,0.0,OK
+DFPlayer STEP-derived / KW12 switch STEP-derived,0.0,OK
+DFPlayer STEP-derived / trimmed metal opener placeholder,0.0,OK
+28mm speaker STEP-derived / KW12 switch STEP-derived,0.0,OK
+28mm speaker STEP-derived / trimmed metal opener placeholder,0.0,OK
+KW12 switch STEP-derived / trimmed metal opener placeholder,0.0,OK

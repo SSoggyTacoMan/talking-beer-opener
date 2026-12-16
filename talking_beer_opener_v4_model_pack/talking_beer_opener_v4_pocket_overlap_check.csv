@@ -1,0 +1,11 @@
+pair,xy_overlap_area_mm2,status
+tp4056 / battery,0.0,OK
+tp4056 / dfplayer,0.0,OK
+tp4056 / speaker,0.0,OK
+tp4056 / switch,0.0,OK
+battery / dfplayer,0.0,OK
+battery / speaker,0.0,OK
+battery / switch,0.0,OK
+dfplayer / speaker,0.0,OK
+dfplayer / switch,0.0,OK
+speaker / switch,0.0,OK
